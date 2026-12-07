@@ -1,39 +1,41 @@
-# Strings Chase — Cordas Partidas
+# Strings Chase — Broken Strings
 
-Demonstração vertical de um jogo de ação 2D desenvolvido em Godot, ambientado no universo Strings. O protótipo apresenta a personagem Ondra enfrentando o Cão-Fuso nas Ruínas Desfiadas.
+A Godot vertical slice for a 2D action game in the Strings universe. Ondra faces the Spindle Hound in the Frayed Ruins.
 
-## O que já existe
+## Current scope
 
-- movimentação, corrida, salto variável, queda e esquiva;
-- combo de dois golpes, ataque aéreo e habilidade especial;
-- hitbox/hurtbox, hitstop, knockback, dano e morte;
-- inimigo com patrulha, alerta, telegrafia, investida e recuperação;
-- HUD, efeitos de combate, paralaxe e iluminação;
-- 30 testes de gameplay em GDScript.
+- movement, running, variable jump, falling and dodge;
+- two-hit combo, aerial attack and special ability;
+- hitboxes, hurtboxes, hit-stop, knockback, damage and death;
+- enemy patrol, alert, telegraph, lunge and recovery;
+- HUD, combat effects, parallax and lighting;
+- one phase and one enemy, with no progression or save system yet.
 
-## Controles
+## Controls
 
-| Ação | Teclas |
+| Action | Keys |
 |---|---|
-| Mover | A/D ou setas |
-| Pular | Espaço, W ou seta para cima |
-| Atacar | X ou J |
-| Especial | C ou K |
-| Esquivar | Shift ou L |
-| Reiniciar | R |
+| Move | A/D or arrows |
+| Jump | Space, W or Up |
+| Attack | X or J |
+| Special | C or K |
+| Dodge | Shift or L |
+| Restart | R |
 
-## Executar
+## Run
 
-Abra a pasta `game/` no Godot 4.7.1 ou execute:
+Open game/ in Godot 4.7.1 or run:
 
-```bash
-godot --path game
-```
+    godot --path game
 
-Para rodar os testes:
+The project uses Git LFS for binary assets. After cloning, run git lfs pull.
 
-```bash
-godot --headless --path game -s res://tests/test_gameplay.gd
-```
+## Tests
 
-O projeto ainda é uma vertical slice: possui uma fase e um inimigo, sem progressão ou salvamento.
+    godot --headless --path game -s res://tests/test_gameplay.gd
+
+Audit evidence from 2026-12-07: 30 passed, 0 failed with the Godot 4.7.1 console binary after resource import.
+
+## AI-assisted development — Vibe Coding
+
+The project uses agent assistance as a focused gameplay feedback loop: inspect the vertical-slice contract, keep movement and combat rules explicit, run the headless gameplay suite, and document what is still intentionally absent. The evidence is the 30-test pass above; it does not claim additional levels, progression, save data or device QA.
